@@ -54,6 +54,19 @@ export const projects: Project[] = [
     year: '2026',
   },
   {
+    id: '11',
+    title: 'DeployOps Agent',
+    description:
+      'AI agent that turns a machine-learning project into a Kubernetes service from a plain-language request ("deploy this model with 2 replicas"). It generates the Dockerfiles, manifests and CI workflow, runs a server-side dry-run, waits for human approval, then deploys and logs every action to MinIO. Team project: I owned infrastructure and security (RBAC, MinIO, CI).',
+    video: '/videos/deployops.mp4',
+    poster: '/images/projects/deployops.jpg',
+    tags: ['Kubernetes', 'LangGraph', 'Docker', 'MinIO', 'Groq', 'Streamlit', 'GitHub Actions'],
+    category: 'devops',
+    github: 'https://github.com/hamid78631/DeployOps',
+    status: 'in-progress',
+    year: '2026',
+  },
+  {
     id: '4',
     title: 'ProLoc — Odoo ERP Deployment',
     description:
