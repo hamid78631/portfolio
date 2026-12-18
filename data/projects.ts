@@ -84,6 +84,8 @@ export const projects: Project[] = [
     title: 'AWS Zabbix Monitoring',
     description:
       'Centralized supervision platform deployed on AWS EC2: a containerized Zabbix server monitoring a hybrid fleet of Linux and Windows Server hosts over a custom VPC.',
+    video: '/videos/aws-zabbix.mp4',
+    poster: '/images/projects/aws-zabbix.jpg',
     tags: ['AWS', 'Docker Compose', 'Zabbix', 'Ubuntu', 'Windows Server'],
     category: 'devops',
     github: 'https://github.com/hamid78631/aws-zabbix-monitoring',
