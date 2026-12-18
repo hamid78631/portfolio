@@ -68,10 +68,12 @@ export const projects: Project[] = [
   },
   {
     id: '4',
-    title: 'ProLoc — Odoo ERP Deployment',
+    title: 'ProLoc — Odoo Rental Module',
     description:
-      'Dockerized Odoo 17 ERP setup for a rental/tooling business, with PostgreSQL persistence and a path to Contacts, Inventory, Purchasing, Invoicing and Maintenance modules.',
-    tags: ['Odoo', 'Docker', 'PostgreSQL', 'WSL2'],
+      'Custom Odoo 17 module for a tool-rental company: requests become contracts with a full workflow (quote, deposit, pickup, return) and automatic invoicing. The return inspection creates the damage report, maintenance ticket and compensation invoice, while fleet availability updates itself and triggers supplier reorders. Runs on Docker with PostgreSQL.',
+    video: '/videos/proloc.mp4',
+    poster: '/images/projects/proloc.jpg',
+    tags: ['Odoo 17', 'Python', 'PostgreSQL', 'Docker', 'XML / QWeb'],
     category: 'erp',
     github: 'https://github.com/hamid78631/ProLoc',
     status: 'in-progress',
