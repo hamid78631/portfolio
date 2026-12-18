@@ -105,10 +105,12 @@ export const projects: Project[] = [
   },
   {
     id: '7',
-    title: 'Librasphere',
+    title: 'LibraSphere',
     description:
-      'Modern library management platform with separate frontend, backend and analytics modules for tracking catalogues, loans and usage.',
-    tags: ['JavaScript', 'React'],
+      'Full-stack library management system with three role-based spaces: a public catalogue for readers, an assistant workspace for loans, returns, overdue alerts and penalties, and an admin back office for books, users and reservations. React front end on a Laravel 12 REST API secured with Sanctum, plus a Python/Flask analytics module.',
+    video: '/videos/librasphere.mp4',
+    poster: '/images/projects/librasphere.jpg',
+    tags: ['React', 'Laravel 12', 'Sanctum', 'SQLite / MySQL', 'Flask'],
     category: 'web',
     github: 'https://github.com/hamid78631/librasphere',
     status: 'in-progress',
