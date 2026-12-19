@@ -16,6 +16,19 @@ export const projects: Project[] = [
     year: '2026',
   },
   {
+    id: '12',
+    title: 'ChatEIH',
+    description:
+      'RAG assistant that answers students\' questions using only the school\'s official texts. Every claim is cited back to its document, page and publication date, and it refuses to answer when nothing in the corpus is similar enough.',
+    video: '/videos/chateih.mp4',
+    poster: '/images/projects/chateih.jpg',
+    tags: ['FastAPI', 'RAG', 'Chroma', 'Groq', 'Sentence Transformers', 'React + TS'],
+    category: 'data',
+    github: 'https://github.com/hamid78631/ChatEIH',
+    status: 'completed',
+    year: '2026',
+  },
+  {
     id: '2',
     title: 'DevHub',
     description:
