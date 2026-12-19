@@ -96,8 +96,10 @@ export const projects: Project[] = [
     id: '6',
     title: 'eBanking App',
     description:
-      'Banking application split into independent frontend and backend services, covering account operations behind a secured Java backend.',
-    tags: ['Java', 'MySQL'],
+      'Online banking platform with a Spring Boot 3.4 (Java 21) REST API and an Angular back office: customers, current and savings accounts, credits, debits and transfers with balance checks, paginated history and OpenAPI docs, plus an AI assistant built with Spring AI and Gemini that streams its answers over SSE.',
+    video: '/videos/ebanking.mp4',
+    poster: '/images/projects/ebanking.jpg',
+    tags: ['Java 21', 'Spring Boot', 'Angular', 'Spring AI', 'JPA / H2'],
     category: 'web',
     github: 'https://github.com/hamid78631/ebanking-app',
     status: 'in-progress',
